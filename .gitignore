@@ -1,0 +1,33 @@
+# === IDE / Editor ===
+.vs/
+.idea/
+.vscode/
+
+# === Python cache ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Virtual environment ===
+venv/
+env/
+
+# === Django ===
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# === System files ===
+.DS_Store
+Thumbs.db
+
+# === CS50 Submit settings ===
+submit50:
+    style: false
